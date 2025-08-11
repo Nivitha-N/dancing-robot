@@ -1,0 +1,234 @@
+body{
+    background: black;
+    color: white;
+}
+.main_div{
+    height: 500px;
+    width: 500px;
+    border: 2px solid red;
+    margin-top:auto;
+    margin-left:32%
+}
+
+.face{
+    height: 150px;
+    width: 150px;
+    background: chartreuse;
+    border-radius: 50% 50% 0 0;
+    margin-top: 50px;
+    margin-left:175px;
+    position:absolute;
+}
+.main_div:hover .face{
+    background-color: blue;
+    animation: changeface 1s infinite ease-in-out;
+}
+
+@keyframes changeface{
+    0%{transform:translatex(20px)}
+    25%{transform:translate(-20px)}
+    50%{transform:translate(20px)}
+    75%{transform:translate(-20px)}
+    100%{transform: translate(20px)}
+
+}
+
+
+.leye,.reye{
+    height: 15px;
+    width: 15px;
+    background: black;
+    border-radius: 50% ;
+
+}
+.eyes{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+.main_div:hover .leye{
+    animation: changeleye 2s infinite ease-in-out;
+}
+@keyframes changeleye{
+    0%{background-color: blue;}
+    50%{background-color: darkorange;}
+    100%{background-color: darkred;}
+
+}
+.main_div:hover .reye{
+    animation: changereye 2s infinite ease-in-out;
+}
+@keyframes changereye{
+    0%{background-color: blue;}
+    50%{background-color: darkorange;}
+    100%{background-color: darkred;}
+
+}
+
+
+
+.mid{
+    height: 175px;
+    width: 150px;
+    background: chartreuse;
+    border-radius: 0 0 25% 25%;
+    margin-top: 120px;
+    margin-left: 5px;
+    position: absolute;
+}
+
+.main_div:hover .mid{
+    background-color: darkcyan;
+    animation: changemid 2s infinite ease-in-out;
+}
+
+@keyframes changemid{
+    0%{transform:rotate(0deg);}
+    25%{transform:rotate(360deg);}
+    50%{transform:rotate(0deg);}
+    75%{transform:rotate(-360deg);}
+    100%{transform:rotate(0deg);}
+
+}
+
+.larm{
+    height: 135px;
+    width: 20px;
+    background:chartreuse;
+    margin-right:5px;
+    margin-top: 125px;
+    border-radius:50px;
+}
+
+.rarm{
+    height: 135px;
+    width: 20px;
+    background:chartreuse;
+    margin-left:30px;
+    margin-top: 125px;
+    border-radius:50px;
+}
+.center{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+.main_div:hover .larm{
+    background-color: blue;
+    animation: changelarm 2s infinite ease-in-out;
+}
+@keyframes changelarm{
+    0%{transform:rotate(45deg);
+        transform-origin:top center;
+    }
+    
+    25%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    50%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+    75%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    100%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+}
+.main_div:hover .rarm{
+    background-color: blue;
+    animation: changelarm 2s infinite ease-in-out;
+}
+@keyframes changerarm{
+    0%{transform:rotate(45deg);
+        transform-origin:top center;
+    }
+    
+    25%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    50%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+    75%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    100%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+}
+    
+.lleg{
+    height:80px;
+    width:20px;
+    background:chartreuse;
+    border-radius:50px;
+    margin-left:150px;
+}
+.rleg{
+    height:80px;
+    width:20px;
+    background: chartreuse;
+    border-radius:50px;
+    margin-right: 150px;
+}
+
+.leg{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top:30px;
+}
+
+.main_div:hover .lleg{
+    background-color: blue;
+    animation: changelarm 2s infinite ease-in-out;
+}
+@keyframes changelleg{
+    0%{transform:rotate(45deg);
+        transform-origin:top center;
+    }
+    
+    25%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    50%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+    75%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    100%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+}
+.main_div:hover .rleg{
+    background-color: blue;
+    animation: changelarm 2s infinite ease-in-out;
+}
+@keyframes changerleg{
+    0%{transform:rotate(45deg);
+        transform-origin:top center;
+    }
+    
+    25%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    50%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+    75%{transform: rotate(-45deg);
+    transform-origin: top center;
+    }
+    100%{transform: rotate(45deg);
+    transform-origin: top center;
+    }
+}
+
+
+
+
+
+
+
+
